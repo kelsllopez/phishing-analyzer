@@ -1,0 +1,64 @@
+{
+  "timestamp": "2026-07-02T02:10:29.397264",
+  "analyst": "Katalina Sepúlveda López",
+  "tool": "phishing-analyzer v1.0",
+  "headers": {
+    "from": "security@paypa1-support.com",
+    "subject": "URGENT: Your account will be suspended in 24 hours!",
+    "spf": "fail (domain of paypa1-support.com does not designate 192.168.56.30 as permitted sender)",
+    "dkim": "absent",
+    "warnings": [
+      "SPF FAIL — el dominio del remitente NO autoriza esta IP",
+      "DKIM ausente — email no está firmado digitalmente",
+      "DMARC no encontrado en authentication-results",
+      "ALERTA: From (paypa1-support.com) ≠ Reply-To (evil-domain.xyz) — técnica común de phishing",
+      "Return-Path (phish.tk) ≠ From (paypa1-support.com) — posible spoofing"
+    ]
+  },
+  "iocs": {
+    "urls": [
+      "http://paypal-secure-login.xyz/verify?token=abc123",
+      "http://194.5.78.22/phish/login.html"
+    ],
+    "ips": [
+      "194.5.78.22"
+    ],
+    "emails": [
+      "random123@phish.tk",
+      "security@paypa1-support.com",
+      "collect@evil-domain.xyz",
+      "bounce@phish.tk",
+      "support@paypa1-support.com"
+    ],
+    "domains": [
+      "evil-domain.xyz",
+      "paypal-secure-login.xyz",
+      "phish.tk",
+      "paypa1-support.com"
+    ]
+  },
+  "keywords": {
+    "urgencia": [
+      "urgent",
+      "immediately",
+      "suspended",
+      "last chance"
+    ],
+    "credenciales": [
+      "password",
+      "username",
+      "login",
+      "credentials"
+    ],
+    "financiero": [
+      "account",
+      "credit card",
+      "payment"
+    ]
+  },
+  "risk": {
+    "total": 155,
+    "level": "🔴 CRÍTICO",
+    "action": "Bloquear inmediatamente — notificar al usuario y escalar a Tier 2"
+  }
+}

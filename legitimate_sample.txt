@@ -1,0 +1,19 @@
+From: newsletter@github.com
+Reply-To: newsletter@github.com
+Return-Path: <newsletter@github.com>
+Subject: Your GitHub monthly digest - June 2026
+Date: Mon, 01 Jun 2026 10:00:00 +0000
+Received-SPF: pass (google.com: domain of github.com designates 192.30.252.0 as permitted sender)
+DKIM-Signature: v=1; a=rsa-sha256; d=github.com; s=selector1
+Authentication-Results: dmarc=pass; dkim=pass; spf=pass
+Message-ID: <digest-june2026@github.com>
+
+Hi there,
+
+Here is your GitHub digest for June 2026.
+
+Your repositories had 42 commits this month.
+Check your activity at https://github.com/dashboard
+
+Thanks for using GitHub!
+The GitHub Team
